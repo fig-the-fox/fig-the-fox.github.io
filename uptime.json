@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T04:13:00.427Z",
-  "window_start": "2026-12-17T04:10:00.000Z",
-  "window_end": "2026-12-18T04:10:00.000Z",
+  "generated_at": "2026-12-18T05:13:01.221Z",
+  "window_start": "2026-12-17T05:10:00.000Z",
+  "window_end": "2026-12-18T05:10:00.000Z",
   "bucket_minutes": 10,
   "last_reading_at": "2026-11-14T12:13:05.000Z",
   "buckets": [
